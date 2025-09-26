@@ -1,0 +1,355 @@
+[0.008s] Invoking command in '/home/mor/rm_vision-main/build/buff_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/mor/rm_vision-main/src/rm_buff-main/buff_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mor/rm_vision-main/install/buff_interfaces
+[0.054s] -- The C compiler identification is GNU 11.4.0
+[0.097s] -- The CXX compiler identification is GNU 11.4.0
+[0.103s] -- Detecting C compiler ABI info
+[0.151s] -- Detecting C compiler ABI info - done
+[0.156s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.156s] -- Detecting C compile features
+[0.156s] -- Detecting C compile features - done
+[0.158s] -- Detecting CXX compiler ABI info
+[0.208s] -- Detecting CXX compiler ABI info - done
+[0.215s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.215s] -- Detecting CXX compile features
+[0.215s] -- Detecting CXX compile features - done
+[0.216s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.315s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.348s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.357s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.358s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.360s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.380s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.396s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.589s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.726s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.948s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.966s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[0.967s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.984s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[0.984s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.984s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.984s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.002s] -- Found PythonExtra: .so  
+[1.057s] -- Configuring done
+[1.078s] -- Generating done
+[1.084s] -- Build files have been written to: /home/mor/rm_vision-main/build/buff_interfaces
+[1.092s] Invoked command in '/home/mor/rm_vision-main/build/buff_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/mor/rm_vision-main/src/rm_buff-main/buff_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mor/rm_vision-main/install/buff_interfaces
+[1.094s] Invoking command in '/home/mor/rm_vision-main/build/buff_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mor/rm_vision-main/build/buff_interfaces -- -j32 -l32
+[1.129s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.139s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.147s] [  2%] Built target ament_cmake_python_symlink_buff_interfaces
+[1.367s] running egg_info
+[1.368s] creating buff_interfaces.egg-info
+[1.368s] writing buff_interfaces.egg-info/PKG-INFO
+[1.368s] writing dependency_links to buff_interfaces.egg-info/dependency_links.txt
+[1.368s] writing top-level names to buff_interfaces.egg-info/top_level.txt
+[1.368s] writing manifest file 'buff_interfaces.egg-info/SOURCES.txt'
+[1.370s] reading manifest file 'buff_interfaces.egg-info/SOURCES.txt'
+[1.370s] writing manifest file 'buff_interfaces.egg-info/SOURCES.txt'
+[1.396s] [  2%] Built target ament_cmake_python_build_buff_interfaces_egg
+[1.452s] [  2%] Built target buff_interfaces__cpp
+[1.459s] [  5%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.459s] [  5%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.462s] [  6%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.465s] [  7%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_c.dir/rosidl_generator_c/buff_interfaces/msg/detail/blade_array__functions.c.o[0m
+[1.466s] [  8%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_c.dir/rosidl_generator_c/buff_interfaces/msg/detail/time_info__functions.c.o[0m
+[1.466s] [ 10%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_c.dir/rosidl_generator_c/buff_interfaces/msg/detail/blade__functions.c.o[0m
+[1.467s] [ 11%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_c.dir/rosidl_generator_c/buff_interfaces/msg/detail/debug_blade__functions.c.o[0m
+[1.467s] [ 12%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_c.dir/rosidl_generator_c/buff_interfaces/msg/detail/debug_blade_array__functions.c.o[0m
+[1.467s] [ 15%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_c.dir/rosidl_generator_c/buff_interfaces/msg/detail/rune_info__functions.c.o[0m
+[1.467s] [ 15%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_c.dir/rosidl_generator_c/buff_interfaces/msg/detail/rune__functions.c.o[0m
+[1.514s] [ 16%] [32m[1mLinking C shared library libbuff_interfaces__rosidl_generator_c.so[0m
+[1.544s] [ 16%] Built target buff_interfaces__rosidl_generator_c
+[1.553s] [ 17%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.554s] [ 18%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.554s] [ 20%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.702s] [ 21%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/buff_interfaces/msg/debug_blade__type_support.cpp.o[0m
+[1.704s] [ 24%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/buff_interfaces/msg/blade_array__type_support.cpp.o[0m
+[1.704s] [ 24%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/buff_interfaces/msg/blade__type_support.cpp.o[0m
+[1.704s] [ 25%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/buff_interfaces/msg/rune__type_support.cpp.o[0m
+[1.704s] [ 27%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/buff_interfaces/msg/time_info__type_support.cpp.o[0m
+[1.704s] [ 27%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/buff_interfaces/msg/debug_blade_array__type_support.cpp.o[0m
+[1.704s] [ 29%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/buff_interfaces/msg/rune_info__type_support.cpp.o[0m
+[1.857s] [ 30%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/buff_interfaces/msg/detail/blade__type_support_c.cpp.o[0m
+[1.857s] [ 31%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/buff_interfaces/msg/detail/debug_blade_array__type_support_c.cpp.o[0m
+[1.860s] [ 32%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/buff_interfaces/msg/detail/blade_array__type_support_c.cpp.o[0m
+[1.869s] [ 34%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/buff_interfaces/msg/detail/debug_blade__type_support_c.cpp.o[0m
+[1.869s] [ 35%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/buff_interfaces/msg/detail/rune_info__type_support_c.cpp.o[0m
+[1.871s] [ 36%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/buff_interfaces/msg/detail/time_info__type_support_c.cpp.o[0m
+[1.872s] [ 37%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/buff_interfaces/msg/detail/rune__type_support_c.cpp.o[0m
+[1.928s] [ 39%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/buff_interfaces/msg/detail/blade_array__type_support.cpp.o[0m
+[1.930s] [ 40%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/buff_interfaces/msg/detail/blade__type_support.cpp.o[0m
+[1.939s] [ 41%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/buff_interfaces/msg/detail/debug_blade__type_support.cpp.o[0m
+[1.945s] [ 43%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/buff_interfaces/msg/detail/debug_blade_array__type_support.cpp.o[0m
+[1.951s] [ 44%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/buff_interfaces/msg/detail/rune__type_support.cpp.o[0m
+[1.955s] [ 45%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/buff_interfaces/msg/detail/rune_info__type_support.cpp.o[0m
+[1.970s] [ 48%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/buff_interfaces/msg/blade__type_support.cpp.o[0m
+[1.971s] [ 48%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/buff_interfaces/msg/detail/time_info__type_support.cpp.o[0m
+[1.985s] [ 49%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/buff_interfaces/msg/detail/dds_fastrtps/blade__type_support.cpp.o[0m
+[1.995s] [ 50%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/buff_interfaces/msg/detail/dds_fastrtps/blade_array__type_support.cpp.o[0m
+[2.000s] [ 53%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/buff_interfaces/msg/debug_blade_array__type_support.cpp.o[0m
+[2.000s] [ 54%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/buff_interfaces/msg/detail/dds_fastrtps/debug_blade__type_support.cpp.o[0m
+[2.002s] [ 55%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/buff_interfaces/msg/detail/dds_fastrtps/debug_blade_array__type_support.cpp.o[0m
+[2.002s] [ 56%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/buff_interfaces/msg/debug_blade__type_support.cpp.o[0m
+[2.004s] [ 53%] [32m[1mLinking CXX shared library libbuff_interfaces__rosidl_typesupport_cpp.so[0m
+[2.008s] [ 58%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/buff_interfaces/msg/blade_array__type_support.cpp.o[0m
+[2.009s] [ 59%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/buff_interfaces/msg/rune__type_support.cpp.o[0m
+[2.009s] [ 60%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/buff_interfaces/msg/detail/dds_fastrtps/rune_info__type_support.cpp.o[0m
+[2.009s] [ 62%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/buff_interfaces/msg/detail/dds_fastrtps/time_info__type_support.cpp.o[0m
+[2.009s] [ 63%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/buff_interfaces/msg/detail/dds_fastrtps/rune__type_support.cpp.o[0m
+[2.009s] [ 64%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/buff_interfaces/msg/rune_info__type_support.cpp.o[0m
+[2.021s] [ 65%] [32mBuilding CXX object CMakeFiles/buff_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/buff_interfaces/msg/time_info__type_support.cpp.o[0m
+[2.107s] [ 67%] [32m[1mLinking CXX shared library libbuff_interfaces__rosidl_typesupport_c.so[0m
+[2.116s] [ 67%] Built target buff_interfaces__rosidl_typesupport_cpp
+[2.159s] [ 68%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/buff_interfaces/msg/detail/blade_array__type_support.c.o[0m
+[2.160s] [ 69%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/buff_interfaces/msg/detail/debug_blade_array__type_support.c.o[0m
+[2.162s] [ 72%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/buff_interfaces/msg/detail/rune__type_support.c.o[0m
+[2.162s] [ 72%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/buff_interfaces/msg/detail/debug_blade__type_support.c.o[0m
+[2.167s] [ 73%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/buff_interfaces/msg/detail/blade__type_support.c.o[0m
+[2.167s] [ 74%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/buff_interfaces/msg/detail/rune_info__type_support.c.o[0m
+[2.181s] [ 75%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/buff_interfaces/msg/detail/time_info__type_support.c.o[0m
+[2.226s] [ 75%] Built target buff_interfaces__rosidl_typesupport_c
+[2.272s] [ 77%] [32m[1mLinking C shared library libbuff_interfaces__rosidl_typesupport_introspection_c.so[0m
+[2.324s] [ 77%] Built target buff_interfaces__rosidl_typesupport_introspection_c
+[2.618s] [ 78%] [32m[1mLinking CXX shared library libbuff_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[2.705s] [ 79%] [32m[1mLinking CXX shared library libbuff_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.712s] [ 79%] Built target buff_interfaces__rosidl_typesupport_fastrtps_c
+[2.744s] [ 81%] [32m[1mLinking CXX shared library libbuff_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[2.762s] [ 81%] Built target buff_interfaces__rosidl_typesupport_fastrtps_cpp
+[2.803s] [ 81%] Built target buff_interfaces__rosidl_typesupport_introspection_cpp
+[2.819s] [ 81%] Built target buff_interfaces
+[2.837s] [ 82%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.262s] [ 82%] Built target buff_interfaces__py
+[3.283s] [ 83%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_py.dir/rosidl_generator_py/buff_interfaces/msg/_debug_blade_array_s.c.o[0m
+[3.283s] [ 84%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_py.dir/rosidl_generator_py/buff_interfaces/msg/_blade_s.c.o[0m
+[3.283s] [ 86%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_py.dir/rosidl_generator_py/buff_interfaces/msg/_rune_s.c.o[0m
+[3.283s] [ 87%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_py.dir/rosidl_generator_py/buff_interfaces/msg/_rune_info_s.c.o[0m
+[3.283s] [ 88%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_py.dir/rosidl_generator_py/buff_interfaces/msg/_blade_array_s.c.o[0m
+[3.284s] [ 89%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_py.dir/rosidl_generator_py/buff_interfaces/msg/_debug_blade_s.c.o[0m
+[3.285s] [ 91%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_generator_py.dir/rosidl_generator_py/buff_interfaces/msg/_time_info_s.c.o[0m
+[3.373s] [ 92%] [32m[1mLinking C shared library rosidl_generator_py/buff_interfaces/libbuff_interfaces__rosidl_generator_py.so[0m
+[3.411s] [ 92%] Built target buff_interfaces__rosidl_generator_py
+[3.429s] [ 93%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/buff_interfaces/_buff_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[3.430s] [ 94%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/buff_interfaces/_buff_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.430s] [ 96%] [32mBuilding C object CMakeFiles/buff_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/buff_interfaces/_buff_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.497s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/buff_interfaces/buff_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.502s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/buff_interfaces/buff_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.503s] [100%] [32m[1mLinking C shared library rosidl_generator_py/buff_interfaces/buff_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.532s] [100%] Built target buff_interfaces__rosidl_typesupport_introspection_c__pyext
+[3.532s] [100%] Built target buff_interfaces__rosidl_typesupport_c__pyext
+[3.534s] [100%] Built target buff_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[3.544s] Invoked command in '/home/mor/rm_vision-main/build/buff_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mor/rm_vision-main/build/buff_interfaces -- -j32 -l32
+[3.544s] Invoking command in '/home/mor/rm_vision-main/build/buff_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mor/rm_vision-main/build/buff_interfaces
+[3.550s] -- Install configuration: ""
+[3.550s] -- Execute custom install script
+[3.550s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/ament_index/resource_index/rosidl_interfaces/buff_interfaces
+[3.557s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/blade.h
+[3.563s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/blade_array.h
+[3.571s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/debug_blade.h
+[3.577s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/debug_blade_array.h
+[3.584s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade__functions.h
+[3.588s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade__struct.h
+[3.594s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade__type_support.h
+[3.599s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade_array__functions.h
+[3.604s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade_array__struct.h
+[3.609s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade_array__type_support.h
+[3.614s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade__functions.h
+[3.620s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade__struct.h
+[3.625s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade__type_support.h
+[3.631s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade_array__functions.h
+[3.638s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade_array__struct.h
+[3.645s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade_array__type_support.h
+[3.652s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune__functions.h
+[3.656s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune__struct.h
+[3.663s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune__type_support.h
+[3.670s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune_info__functions.h
+[3.677s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune_info__struct.h
+[3.683s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune_info__type_support.h
+[3.689s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/time_info__functions.h
+[3.696s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/time_info__struct.h
+[3.703s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/time_info__type_support.h
+[3.709s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/rosidl_generator_c__visibility_control.h
+[3.714s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/rune.h
+[3.720s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/rune_info.h
+[3.726s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/time_info.h
+[3.731s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/environment/library_path.sh
+[3.737s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/environment/library_path.dsv
+[3.744s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade__rosidl_typesupport_fastrtps_c.h
+[3.750s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade_array__rosidl_typesupport_fastrtps_c.h
+[3.756s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade__rosidl_typesupport_fastrtps_c.h
+[3.761s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade_array__rosidl_typesupport_fastrtps_c.h
+[3.768s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune__rosidl_typesupport_fastrtps_c.h
+[3.774s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune_info__rosidl_typesupport_fastrtps_c.h
+[3.780s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/time_info__rosidl_typesupport_fastrtps_c.h
+[3.785s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.791s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade__rosidl_typesupport_introspection_c.h
+[3.798s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade_array__rosidl_typesupport_introspection_c.h
+[3.804s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade__rosidl_typesupport_introspection_c.h
+[3.811s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade_array__rosidl_typesupport_introspection_c.h
+[3.816s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune__rosidl_typesupport_introspection_c.h
+[3.822s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune_info__rosidl_typesupport_introspection_c.h
+[3.828s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/time_info__rosidl_typesupport_introspection_c.h
+[3.832s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.839s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/blade.hpp
+[3.845s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/blade_array.hpp
+[3.850s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/debug_blade.hpp
+[3.854s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/debug_blade_array.hpp
+[3.860s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade__builder.hpp
+[3.864s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade__struct.hpp
+[3.870s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade__traits.hpp
+[3.875s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade__type_support.hpp
+[3.880s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade_array__builder.hpp
+[3.886s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade_array__struct.hpp
+[3.892s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade_array__traits.hpp
+[3.897s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade_array__type_support.hpp
+[3.903s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade__builder.hpp
+[3.908s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade__struct.hpp
+[3.912s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade__traits.hpp
+[3.919s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade__type_support.hpp
+[3.924s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade_array__builder.hpp
+[3.929s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade_array__struct.hpp
+[3.934s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade_array__traits.hpp
+[3.941s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade_array__type_support.hpp
+[3.946s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune__builder.hpp
+[3.952s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune__struct.hpp
+[3.958s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune__traits.hpp
+[3.962s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune__type_support.hpp
+[3.967s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune_info__builder.hpp
+[3.972s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune_info__struct.hpp
+[3.977s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune_info__traits.hpp
+[3.983s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune_info__type_support.hpp
+[3.989s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/time_info__builder.hpp
+[3.993s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/time_info__struct.hpp
+[3.998s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/time_info__traits.hpp
+[4.005s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/time_info__type_support.hpp
+[4.011s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.016s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/rune.hpp
+[4.023s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/rune_info.hpp
+[4.028s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/time_info.hpp
+[4.033s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade__rosidl_typesupport_fastrtps_cpp.hpp
+[4.038s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade_array__rosidl_typesupport_fastrtps_cpp.hpp
+[4.043s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade__rosidl_typesupport_fastrtps_cpp.hpp
+[4.048s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade_array__rosidl_typesupport_fastrtps_cpp.hpp
+[4.054s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune__rosidl_typesupport_fastrtps_cpp.hpp
+[4.059s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune_info__rosidl_typesupport_fastrtps_cpp.hpp
+[4.064s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/time_info__rosidl_typesupport_fastrtps_cpp.hpp
+[4.069s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.074s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade__rosidl_typesupport_introspection_cpp.hpp
+[4.079s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/blade_array__rosidl_typesupport_introspection_cpp.hpp
+[4.085s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade__rosidl_typesupport_introspection_cpp.hpp
+[4.089s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/debug_blade_array__rosidl_typesupport_introspection_cpp.hpp
+[4.095s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune__rosidl_typesupport_introspection_cpp.hpp
+[4.102s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/rune_info__rosidl_typesupport_introspection_cpp.hpp
+[4.106s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/include/buff_interfaces/buff_interfaces/msg/detail/time_info__rosidl_typesupport_introspection_cpp.hpp
+[4.113s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/environment/pythonpath.sh
+[4.119s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/environment/pythonpath.dsv
+[4.125s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces-1.0.0-py3.10.egg-info/PKG-INFO
+[4.130s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces-1.0.0-py3.10.egg-info/SOURCES.txt
+[4.134s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces-1.0.0-py3.10.egg-info/dependency_links.txt
+[4.139s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces-1.0.0-py3.10.egg-info/top_level.txt
+[4.146s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/__init__.py
+[4.151s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/_buff_interfaces_s.ep.rosidl_typesupport_c.c
+[4.155s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/_buff_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.161s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/_buff_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[4.168s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/buff_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.174s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/buff_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.179s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/buff_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.185s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/libbuff_interfaces__rosidl_generator_py.so
+[4.191s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/__init__.py
+[4.197s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_blade.py
+[4.203s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_blade_array.py
+[4.209s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_blade_array_s.c
+[4.216s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_blade_s.c
+[4.221s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_debug_blade.py
+[4.226s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_debug_blade_array.py
+[4.232s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_debug_blade_array_s.c
+[4.238s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_debug_blade_s.c
+[4.243s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_rune.py
+[4.249s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_rune_info.py
+[4.256s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_rune_info_s.c
+[4.262s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_rune_s.c
+[4.268s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_time_info.py
+[4.274s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_time_info_s.c
+[4.280s] -- Up-to-date symlink: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/buff_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.280s] -- Up-to-date symlink: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/buff_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.280s] -- Up-to-date symlink: /home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/buff_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.280s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/Blade.idl
+[4.284s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/BladeArray.idl
+[4.289s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/DebugBlade.idl
+[4.293s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/DebugBladeArray.idl
+[4.299s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/Rune.idl
+[4.304s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/RuneInfo.idl
+[4.309s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/TimeInfo.idl
+[4.314s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/Blade.msg
+[4.320s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/BladeArray.msg
+[4.325s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/DebugBlade.msg
+[4.330s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/DebugBladeArray.msg
+[4.334s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/Rune.msg
+[4.341s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/RuneInfo.msg
+[4.347s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/msg/TimeInfo.msg
+[4.351s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/ament_index/resource_index/package_run_dependencies/buff_interfaces
+[4.357s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/ament_index/resource_index/parent_prefix_path/buff_interfaces
+[4.363s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/environment/ament_prefix_path.sh
+[4.369s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/environment/ament_prefix_path.dsv
+[4.373s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/environment/path.sh
+[4.380s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/environment/path.dsv
+[4.385s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/local_setup.bash
+[4.392s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/local_setup.sh
+[4.398s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/local_setup.zsh
+[4.404s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/local_setup.dsv
+[4.409s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/package.dsv
+[4.413s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/ament_index/resource_index/packages/buff_interfaces
+[4.418s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/rosidl_cmake-extras.cmake
+[4.423s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.430s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.434s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[4.439s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[4.445s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.449s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.455s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/buff_interfacesConfig.cmake
+[4.460s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/buff_interfacesConfig-version.cmake
+[4.466s] -- Symlinking: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/package.xml
+[4.472s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_generator_c.so
+[4.472s] -- Set runtime path of "/home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_generator_c.so" to ""
+[4.472s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_typesupport_fastrtps_c.so
+[4.472s] -- Set runtime path of "/home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[4.472s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_typesupport_introspection_c.so
+[4.472s] -- Set runtime path of "/home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[4.472s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_typesupport_c.so
+[4.472s] -- Set runtime path of "/home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_typesupport_c.so" to ""
+[4.472s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[4.472s] -- Set runtime path of "/home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[4.472s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_typesupport_introspection_cpp.so
+[4.472s] -- Set runtime path of "/home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[4.473s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_typesupport_cpp.so
+[4.473s] -- Set runtime path of "/home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_typesupport_cpp.so" to ""
+[4.492s] Listing '/home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces'...
+[4.492s] Compiling '/home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/__init__.py'...
+[4.492s] Listing '/home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg'...
+[4.492s] Compiling '/home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/__init__.py'...
+[4.492s] Compiling '/home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_blade.py'...
+[4.492s] Compiling '/home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_blade_array.py'...
+[4.492s] Compiling '/home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_debug_blade.py'...
+[4.492s] Compiling '/home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_debug_blade_array.py'...
+[4.492s] Compiling '/home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_rune.py'...
+[4.492s] Compiling '/home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_rune_info.py'...
+[4.492s] Compiling '/home/mor/rm_vision-main/install/buff_interfaces/local/lib/python3.10/dist-packages/buff_interfaces/msg/_time_info.py'...
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_generator_py.so
+[4.495s] -- Set runtime path of "/home/mor/rm_vision-main/install/buff_interfaces/lib/libbuff_interfaces__rosidl_generator_py.so" to ""
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/export_buff_interfaces__rosidl_generator_cExport.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/export_buff_interfaces__rosidl_generator_cExport-noconfig.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/export_buff_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/export_buff_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/buff_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/buff_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/buff_interfaces__rosidl_typesupport_cExport.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/buff_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/export_buff_interfaces__rosidl_generator_cppExport.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/export_buff_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/export_buff_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/buff_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/buff_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/buff_interfaces__rosidl_typesupport_cppExport.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/buff_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/export_buff_interfaces__rosidl_generator_pyExport.cmake
+[4.495s] -- Installing: /home/mor/rm_vision-main/install/buff_interfaces/share/buff_interfaces/cmake/export_buff_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[4.496s] Invoked command in '/home/mor/rm_vision-main/build/buff_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mor/rm_vision-main/build/buff_interfaces

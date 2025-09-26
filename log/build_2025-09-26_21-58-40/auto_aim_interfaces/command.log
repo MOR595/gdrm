@@ -1,0 +1,6 @@
+Invoking command in '/home/mor/rm_vision-main/build/auto_aim_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/mor/rm_vision-main/src/auto_aim_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mor/rm_vision-main/install/auto_aim_interfaces
+Invoked command in '/home/mor/rm_vision-main/build/auto_aim_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/mor/rm_vision-main/src/auto_aim_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mor/rm_vision-main/install/auto_aim_interfaces
+Invoking command in '/home/mor/rm_vision-main/build/auto_aim_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mor/rm_vision-main/build/auto_aim_interfaces -- -j32 -l32
+Invoked command in '/home/mor/rm_vision-main/build/auto_aim_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mor/rm_vision-main/build/auto_aim_interfaces -- -j32 -l32
+Invoking command in '/home/mor/rm_vision-main/build/auto_aim_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mor/rm_vision-main/build/auto_aim_interfaces
+Invoked command in '/home/mor/rm_vision-main/build/auto_aim_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mor/rm_vision-main/build/auto_aim_interfaces

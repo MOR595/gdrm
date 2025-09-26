@@ -1,0 +1,15 @@
+camera: hik
+# 指定使用的相机类型为海康威视（Hikvision）相机
+odom2camera:
+  xyz: "\"0.10 0.0  0.05\""
+  rpy: "\"0.0  0.0  0.0\""
+# 相机相对于里程计坐标系的位置偏移（单位：米）
+# 机相对于里程计坐标系的姿态旋转（单位：弧度）
+
+armor_detector_log_level: INFO
+armor_tracker_log_level: INFO
+buff_detector_log_level: INFO
+buff_tracker_log_level: INFO
+serial_log_level: INFO
+auto_record_log_level: INFO
+#以上的日志级别默认为INFO

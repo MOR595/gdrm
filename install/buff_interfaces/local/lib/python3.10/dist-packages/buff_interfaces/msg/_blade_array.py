@@ -1,0 +1,1 @@
+/home/mor/rm_vision-main/build/buff_interfaces/rosidl_generator_py/buff_interfaces/msg/_blade_array.py

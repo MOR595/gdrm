@@ -1,0 +1,1 @@
+/home/mor/rm_vision-main/build/buff_interfaces/rosidl_generator_c/buff_interfaces/msg/detail/blade_array__struct.h

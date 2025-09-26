@@ -1,0 +1,1 @@
+/home/mor/rm_vision-main/build/buff_interfaces/rosidl_generator_cpp/buff_interfaces/msg/detail/rune_info__traits.hpp

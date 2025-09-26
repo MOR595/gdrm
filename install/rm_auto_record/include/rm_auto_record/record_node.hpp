@@ -1,0 +1,1 @@
+/home/mor/rm_vision-main/src/rm_auto_record/include/rm_auto_record/record_node.hpp

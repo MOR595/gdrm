@@ -1,0 +1,1 @@
+/home/mor/rm_vision-main/build/buff_interfaces/ament_cmake_core/buff_interfacesConfig-version.cmake

@@ -1,0 +1,6 @@
+Invoking command in '/home/mor/rm_vision-main/build/buff_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/mor/rm_vision-main/src/rm_buff-main/buff_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mor/rm_vision-main/install/buff_interfaces
+Invoked command in '/home/mor/rm_vision-main/build/buff_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/mor/rm_vision-main/src/rm_buff-main/buff_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mor/rm_vision-main/install/buff_interfaces
+Invoking command in '/home/mor/rm_vision-main/build/buff_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mor/rm_vision-main/build/buff_interfaces -- -j32 -l32
+Invoked command in '/home/mor/rm_vision-main/build/buff_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mor/rm_vision-main/build/buff_interfaces -- -j32 -l32
+Invoking command in '/home/mor/rm_vision-main/build/buff_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mor/rm_vision-main/build/buff_interfaces
+Invoked command in '/home/mor/rm_vision-main/build/buff_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mor/rm_vision-main/build/buff_interfaces

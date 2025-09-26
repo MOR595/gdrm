@@ -1,0 +1,1 @@
+/home/mor/rm_vision-main/build/rm_gimbal_description/ament_cmake_core/rm_gimbal_descriptionConfig-version.cmake

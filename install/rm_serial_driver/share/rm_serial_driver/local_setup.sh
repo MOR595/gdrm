@@ -1,0 +1,1 @@
+/home/mor/rm_vision-main/build/rm_serial_driver/ament_cmake_environment_hooks/local_setup.sh

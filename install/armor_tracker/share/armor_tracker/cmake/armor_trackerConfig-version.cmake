@@ -1,0 +1,1 @@
+/home/mor/rm_vision-main/build/armor_tracker/ament_cmake_core/armor_trackerConfig-version.cmake

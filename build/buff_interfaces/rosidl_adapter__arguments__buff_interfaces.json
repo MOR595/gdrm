@@ -1,0 +1,12 @@
+{
+  "package_name": "buff_interfaces",
+  "non_idl_tuples": [
+    "/home/mor/rm_vision-main/src/rm_buff-main/buff_interfaces:msg/Blade.msg",
+    "/home/mor/rm_vision-main/src/rm_buff-main/buff_interfaces:msg/BladeArray.msg",
+    "/home/mor/rm_vision-main/src/rm_buff-main/buff_interfaces:msg/DebugBlade.msg",
+    "/home/mor/rm_vision-main/src/rm_buff-main/buff_interfaces:msg/DebugBladeArray.msg",
+    "/home/mor/rm_vision-main/src/rm_buff-main/buff_interfaces:msg/Rune.msg",
+    "/home/mor/rm_vision-main/src/rm_buff-main/buff_interfaces:msg/RuneInfo.msg",
+    "/home/mor/rm_vision-main/src/rm_buff-main/buff_interfaces:msg/TimeInfo.msg"
+  ]
+}

@@ -1,0 +1,1 @@
+/home/mor/rm_vision-main/build/buff_interfaces/rosidl_typesupport_fastrtps_c/buff_interfaces/msg/detail/rune_info__rosidl_typesupport_fastrtps_c.h

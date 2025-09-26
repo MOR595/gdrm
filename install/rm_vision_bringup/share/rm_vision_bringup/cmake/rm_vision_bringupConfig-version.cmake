@@ -1,0 +1,1 @@
+/home/mor/rm_vision-main/build/rm_vision_bringup/ament_cmake_core/rm_vision_bringupConfig-version.cmake

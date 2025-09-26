@@ -1,0 +1,1 @@
+/home/mor/rm_vision-main/build/rm_auto_record/ament_cmake_core/rm_auto_recordConfig-version.cmake

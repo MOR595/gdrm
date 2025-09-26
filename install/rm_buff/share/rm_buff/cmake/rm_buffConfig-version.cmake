@@ -1,0 +1,1 @@
+/home/mor/rm_vision-main/build/rm_buff/ament_cmake_core/rm_buffConfig-version.cmake
