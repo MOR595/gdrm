@@ -140,7 +140,7 @@ libbuff_detector.so: /usr/local/lib/libopencv_photo.so.4.12.0
 libbuff_detector.so: /usr/local/lib/libopencv_stitching.so.4.12.0
 libbuff_detector.so: /usr/local/lib/libopencv_video.so.4.12.0
 libbuff_detector.so: /usr/local/lib/libopencv_videoio.so.4.12.0
-libbuff_detector.so: /usr/lib/libopenvino.so.2023.2.0
+libbuff_detector.so: /usr/lib/libopenvino.so.2025.3.0
 libbuff_detector.so: /opt/ros/humble/lib/libclass_loader.so
 libbuff_detector.so: /opt/ros/humble/lib/libcomposition_interfaces__rosidl_typesupport_fastrtps_c.so
 libbuff_detector.so: /opt/ros/humble/lib/libcomposition_interfaces__rosidl_typesupport_introspection_c.so

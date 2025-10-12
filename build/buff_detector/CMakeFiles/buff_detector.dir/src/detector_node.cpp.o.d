@@ -956,8 +956,8 @@ CMakeFiles/buff_detector.dir/src/detector_node.cpp.o: \
  /usr/include/openvino/core/type.hpp \
  /usr/include/openvino/core/core_visibility.hpp \
  /usr/include/openvino/core/visibility.hpp \
- /usr/include/openvino/core/deprecated.hpp \
  /usr/include/openvino/core/except.hpp \
+ /usr/include/openvino/core/deprecated.hpp \
  /usr/include/openvino/core/runtime_attribute.hpp \
  /usr/include/openvino/core/node_vector.hpp \
  /usr/include/openvino/core/rtti.hpp \
@@ -970,9 +970,12 @@ CMakeFiles/buff_detector.dir/src/detector_node.cpp.o: \
  /usr/include/openvino/core/coordinate_diff.hpp \
  /usr/include/openvino/core/dimension.hpp \
  /usr/include/openvino/core/interval.hpp \
+ /usr/include/openvino/core/symbol.hpp \
  /usr/include/openvino/core/enum_mask.hpp \
- /usr/include/openvino/core/graph_util.hpp /usr/include/c++/11/stack \
- /usr/include/c++/11/bits/stl_stack.h \
+ /usr/include/openvino/core/graph_util.hpp /usr/include/c++/11/filesystem \
+ /usr/include/c++/11/bits/fs_fwd.h /usr/include/c++/11/bits/fs_path.h \
+ /usr/include/c++/11/bits/fs_dir.h /usr/include/c++/11/bits/fs_ops.h \
+ /usr/include/c++/11/stack /usr/include/c++/11/bits/stl_stack.h \
  /usr/include/openvino/core/model.hpp /usr/include/openvino/core/node.hpp \
  /usr/include/openvino/core/descriptor/input.hpp \
  /usr/include/openvino/core/descriptor/tensor.hpp \
@@ -982,6 +985,10 @@ CMakeFiles/buff_detector.dir/src/detector_node.cpp.o: \
  /usr/include/openvino/core/type/element_type.hpp \
  /usr/include/openvino/core/type/bfloat16.hpp \
  /usr/include/openvino/core/type/float16.hpp \
+ /usr/include/openvino/core/type/float4_e2m1.hpp \
+ /usr/include/openvino/core/type/float8_e4m3.hpp \
+ /usr/include/openvino/core/type/float8_e5m2.hpp \
+ /usr/include/openvino/core/type/float8_e8m0.hpp \
  /usr/include/openvino/runtime/tensor.hpp \
  /usr/include/openvino/runtime/allocator.hpp \
  /usr/include/openvino/core/descriptor/output.hpp \
@@ -989,26 +996,6 @@ CMakeFiles/buff_detector.dir/src/detector_node.cpp.o: \
  /usr/include/openvino/core/node_input.hpp \
  /usr/include/openvino/op/util/variable.hpp \
  /usr/include/openvino/op/util/variable_value.hpp \
- /usr/include/ngraph/runtime/host_tensor.hpp \
- /usr/include/ngraph/descriptor/output.hpp \
- /usr/include/ngraph/descriptor/input.hpp \
- /usr/include/ngraph/descriptor/tensor.hpp \
- /usr/include/ngraph/partial_shape.hpp \
- /usr/include/ngraph/attribute_adapter.hpp \
- /usr/include/ngraph/enum_names.hpp /usr/include/ngraph/check.hpp \
- /usr/include/ngraph/except.hpp /usr/include/ngraph/deprecated.hpp \
- /usr/include/ngraph/ngraph_visibility.hpp \
- /usr/include/ngraph/visibility.hpp /usr/include/ngraph/type.hpp \
- /usr/include/ngraph/dimension.hpp /usr/include/ngraph/interval.hpp \
- /usr/include/ngraph/op/util/attr_types.hpp /usr/include/ngraph/rank.hpp \
- /usr/include/ngraph/shape.hpp /usr/include/ngraph/axis_set.hpp \
- /usr/include/ngraph/strides.hpp \
- /usr/include/ngraph/type/element_type.hpp \
- /usr/include/ngraph/type/bfloat16.hpp \
- /usr/include/ngraph/type/float16.hpp /usr/include/ngraph/node_output.hpp \
- /usr/include/ngraph/runtime/tensor.hpp \
- /usr/include/ngraph/type/element_type_traits.hpp \
- /usr/include/openvino/core/type/element_type_traits.hpp \
  /usr/include/openvino/op/assign.hpp \
  /usr/include/openvino/op/util/assign_base.hpp \
  /usr/include/openvino/op/sink.hpp /usr/include/openvino/op/op.hpp \
@@ -1019,42 +1006,24 @@ CMakeFiles/buff_detector.dir/src/detector_node.cpp.o: \
  /usr/include/openvino/op/util/read_value_base.hpp \
  /usr/include/openvino/op/result.hpp \
  /usr/include/openvino/pass/serialize.hpp \
- /usr/include/ngraph/opsets/opset.hpp /usr/include/ngraph/factory.hpp \
- /usr/include/ngraph/node.hpp /usr/include/ngraph/attribute_visitor.hpp \
- /usr/include/ngraph/coordinate.hpp \
- /usr/include/ngraph/coordinate_diff.hpp \
- /usr/include/ngraph/node_input.hpp \
- /usr/include/ngraph/op/util/op_annotations.hpp \
- /usr/include/ngraph/op/util/variable.hpp \
- /usr/include/ngraph/op/util/variable_value.hpp \
- /usr/include/ngraph/output_vector.hpp \
  /usr/include/openvino/opsets/opset.hpp \
  /usr/include/openvino/pass/pass.hpp \
  /usr/include/openvino/pass/pass_config.hpp \
  /usr/include/openvino/core/rt_info.hpp \
- /usr/include/openvino/core/validation_util.hpp \
- /usr/include/openvino/op/constant.hpp \
- /usr/include/ngraph/runtime/shared_buffer.hpp \
- /usr/include/ngraph/runtime/aligned_buffer.hpp \
- /usr/include/ngraph/util.hpp /usr/include/ngraph/axis_vector.hpp \
- /usr/include/ngraph/graph_util.hpp /usr/include/ngraph/function.hpp \
- /usr/include/ngraph/op/assign.hpp /usr/include/ngraph/op/sink.hpp \
- /usr/include/ngraph/op/op.hpp \
- /usr/include/ngraph/op/util/variable_extension.hpp \
- /usr/include/ngraph/op/parameter.hpp \
- /usr/include/ngraph/op/read_value.hpp /usr/include/ngraph/op/result.hpp \
  /usr/include/openvino/core/version.hpp \
  /usr/include/openvino/core/preprocess/color_format.hpp \
  /usr/include/openvino/core/preprocess/input_info.hpp \
  /usr/include/openvino/core/preprocess/input_model_info.hpp \
  /usr/include/openvino/core/preprocess/input_tensor_info.hpp \
  /usr/include/openvino/core/preprocess/preprocess_steps.hpp \
+ /usr/include/openvino/core/preprocess/padding_mode.hpp \
  /usr/include/openvino/core/preprocess/resize_algorithm.hpp \
  /usr/include/openvino/core/preprocess/output_info.hpp \
  /usr/include/openvino/core/preprocess/output_model_info.hpp \
  /usr/include/openvino/core/preprocess/output_tensor_info.hpp \
  /usr/include/openvino/core/preprocess/postprocess_steps.hpp \
  /usr/include/openvino/core/preprocess/pre_post_process.hpp \
+ /usr/include/openvino/core/type/element_type_traits.hpp \
  /usr/include/openvino/runtime/runtime.hpp \
  /usr/include/openvino/runtime/core.hpp \
  /usr/include/openvino/core/extension.hpp \
